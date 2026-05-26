@@ -1,0 +1,15 @@
+export const Colors = {
+  red:       '#e81c1c',
+  red2:      '#ff3333',
+  redDark:   '#a50000',
+  redGlow:   'rgba(232,28,28,0.4)',
+  black:     '#000000',
+  card:      'rgba(255,255,255,0.05)',
+  border:    'rgba(255,255,255,0.09)',
+  text:      'rgba(255,255,255,0.7)',
+  input:     '#111318',
+  green:     '#4ade80',
+  yellow:    '#fbbf24',
+  white:       '#ffffff',
+  darkOverlay: 'rgba(0,0,0,0.85)',
+};

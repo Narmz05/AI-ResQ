@@ -1,2 +1,2 @@
 # AI-ResQ
-Distress Sound  Detection using CNN
+Distress Detection using CNN
